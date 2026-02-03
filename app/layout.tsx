@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Lumivane | Advanced Technology Solutions",
-  description: "Lumivane - Your trusted partner in advanced technology solutions and innovative digital experiences for modern businesses.",
+  title: "Fluxen | Dynamic Technology Solutions",
+  description: "Fluxen - Your trusted partner in dynamic technology solutions and innovative digital experiences for modern businesses.",
 };
 
 export default function RootLayout({

@@ -13,8 +13,8 @@ export async function POST() {
                     price_data: {
                         currency: "usd",
                         product_data: {
-                            name: "Lumivane - Premium Consultation",
-                            description: "Professional technology consultation and advanced solutions services",
+                            name: "Fluxen - Premium Consultation",
+                            description: "Professional technology consultation and dynamic solutions services",
                         },
                         unit_amount: 9999, // $99.99
                     },
